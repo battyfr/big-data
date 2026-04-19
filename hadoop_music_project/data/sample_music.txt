@@ -1,0 +1,5 @@
+tinynotation: 4/4 c4 d4 e4 f4 g1
+tinynotation: 4/4 c#4 d#4 f1
+tinynotation: 4/4 c4 e4 g4 c5
+tinynotation: 4/4 f4 a4 c5
+tinynotation: 4/4 c4 d4 e4 f4 g1
